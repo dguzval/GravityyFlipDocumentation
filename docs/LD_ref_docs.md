@@ -1,4 +1,4 @@
-# Frequently Asked Questions (FAQ)
+# Frequently Asked Questions (FAQs)
 
 ### **How come I keep falling through the platform in my level?**
 

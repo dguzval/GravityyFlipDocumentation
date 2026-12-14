@@ -1,0 +1,28 @@
+- [Gravity Flip](/)
+- Game Developers
+
+  - [Conceptual Documentation](gd_con_home.md)
+    - [Key Concepts](gd_key_concepts.md)
+    - [Understanding Gravity Flip Structure and User Flow](gd_structure_and_userflow.md)
+    - [Key Components](gd_key_components.md)
+    - [Software Requirements](gd_software_reqs.md)
+  - [Task Documentation](gd_task_home.md)
+    - [Setting up Project](gd_setup_project.md)
+    - [Implementing a New Game Mechanic](gd_implement_new_mechanic.md)
+    - [Modifying an Existing Game Mechanic](gd_modify_mechanic.md)
+    - [Updating Level State](gd_update_levelstate.md)
+    - [Adding Player Information to Firebase](gd_adding_info_to_firebase.md)
+    - [Exporting and Building the Game](gd_export_game.md)
+  - [Reference Documentation](gd_ref_docs.md)
+    - [Frequently Asked Questions (FAQs)](gd_faq.md)
+    - [Godot Functions and Signals](gd_godot_reference.md)
+    - [Error Messages and Troubleshooting Guide](gd_troubleshoot_errors_guide.md)
+    - [Reporting an Issue](gd_reporting_an_issue.md)
+
+- Level Designers
+  - [Conceptual Documentation](LD_concept_docs.md)
+    - [Gameplay Mechanics of Gravity Flip](ld_gameplay_mechanics.md)
+    - [Key Concepts](ld_key_concepts.md)
+    - [Understanding the Godot Scene Editor](ld_scene_editor.md)
+  - [Task Documentation](LD_task_docs.md)
+  - [Reference Documentation](LD_ref_docs.md)
