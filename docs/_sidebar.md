@@ -32,3 +32,7 @@
     - [Testing and Validating a Level](ld_test_validate_level.md)
     - [Publishing your Level to Gravity Flip](ld_publish_level.md)
   - [Reference Documentation](LD_ref_docs.md)
+    - [Frequently Asked Questions(FAQs)](ld_faqs.md)
+    - [Gameplay Mechanic Guide](ld_mechanic_guide.md)
+    - [Glossary](ld_glossary.md)
+    - [Reporting an Issue](ld_reporting_issue.md)
