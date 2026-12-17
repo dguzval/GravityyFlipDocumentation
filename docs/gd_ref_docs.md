@@ -1,10 +1,10 @@
 # Reference Guides
 
 
-<a href="#/gd_faq">Frequently Asked Questions (FAQs)</a>
+[Frequently Asked Questions (FAQs)](gd_faq.md)
 
-<a href="#/gd_godot_reference_guide">Godot Functions and Signals Reference</a>
+[Godot Functions and Signals Reference](gd_godot_reference.md)
 
-<a href="#/gd_troubleshoot_errors_guide">Error Messages and Troubleshooting Guide</a>
+[Error Messages and Troubleshooting Guide](gd_troubleshoot_errors_guide.md)
 
-<a href="#/gd_reporting_an_issue">Reporting an Issue</a>
+[Reporting an Issue](gd_reporting_an_issue.md)

@@ -5,11 +5,11 @@ Gravity Flip is a 2D platformer developed inside Godot Engine version 4.5. Withi
 
 This documentation is meant for developers wanting to understand, build, and expand upon the current status of Gravity Flip. Throughout this documentation you’ll learn how to recreate key functions, get an overview of the Gravity Flip Architecture, and learn about some of the basic information required to work within Godot and GDScript.
 
-<a href="#/gd_key_concepts">Key Concepts</a>
+[Key Concepts](gd_key_concepts.md)
 
-<a href="#/gd_structure_and_userflow">Understanding Gravity Flip Structure and User Flow</a>
+[Understanding Gravity Flip Structure and User Flow](gd_structure_and_userflow.md)
 
-<a href="#/gd_key_components">Key Components of Gravity Flip</a>
+[Key Components of Gravity Flip](gd_key_components.md)
 
-<a href="#/gd_software_reqs">Software Requirements</a>
+[Software Requirements](gd_software_reqs.md)
 

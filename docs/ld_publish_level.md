@@ -8,7 +8,7 @@ This section will go over how you can set up your level for review by owners
 2. Find the path to your local repository and type in the following command into the terminal:
 
    ```bash
-   cd YOUR_LOCAL_PATH
+   cd YOUR_PROJECT_LOCAL_PATH
    ```
 
 3. In your repository, type in the following command in the terminal to check any changes stored on your computer. You should see files that are labeled as untracked files. These should be files that you’ve added within the project.
@@ -43,12 +43,12 @@ This section will go over how you can set up your level for review by owners
    git commit -m "added new level"
    ```
 
-8. Type in the following to push the changes to the repository branch
+8. Enter the following to push the changes to the repository branch
 
    ```bash
    git push --set-upstream origin new_level
    ```
 
-9. Open up github, and click on the **compare & pull request** to write a summary of your added files and changes and make a pull request for the owners to review
+9. Open github, and click on **compare & pull request** to write a summary of your added files and changes and make a pull request for the owners to review
 
    ![GitHub Compare and Pull Request](images/github_pull_request.png)

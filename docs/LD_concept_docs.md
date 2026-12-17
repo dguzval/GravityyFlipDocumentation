@@ -6,8 +6,8 @@ Gravity Flip is a fun 2D puzzle-platformer developed using the Godot game engine
 
 This documentation focuses on how level designers can utilize Godot's editor to create and modify levels using Gravity Flip's existing gameplay mechanics. Below you’ll learn what those mechanics are, how to navigate the editor and other important information required for working inside Gravity Flip.
 
-<a href="#/ld_gameplay_mechanics">Gameplay Mechanics of Gravity Flip</a>
+[Gameplay Mechanics of Gravity Flip](ld_gameplay_mechanics.md)
 
-<a href="#/ld_key_concepts">Key Concepts</a>
+[Key Concepts](ld_key_concepts.md)
 
-<a href="#/ld_scene_editor">Understanding the Godot Scene Editor</a>
+[Understanding the Godot Scene Editor](ld_scene_editor.md)

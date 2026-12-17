@@ -1,9 +1,9 @@
 # Reference Guides
 
-<a href="#/ld_faqs">Frequently Asked Questions(FAQs)</a>
+[Frequently Asked Questions(FAQs)](ld_faqs.md)
 
-<a href="#/ld_mechanic_guide">Gameplay Mechanic Guide</a>
+[Gameplay Mechanic Guide](ld_mechanic_guide.md)
 
-<a href="#/ld_glossary">Glossary</a>
+[Glossary](ld_glossary.md)
 
-<a href="#/ld_reporting_issue">Reporting an Issue</a>
+[Reporting an Issue](ld_reporting_issue.md)

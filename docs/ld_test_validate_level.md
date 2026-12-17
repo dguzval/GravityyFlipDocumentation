@@ -14,6 +14,6 @@ This section will walk you through how to test and validate your level without h
 ## Validating your Level
 
 1. Play the level as if you know the puzzle
-2. If there is any issues with placement of game objects either, exit the game viewport and do one of the following:
+2. If there is any issues with placement of game objects, exit the game viewport and do one of the following:
    * Click on the game object you want to move, and orient it using the **Transform** option in the details panel
    * Click on the game object you want to move, and use the options in the top left side of the scene editor viewport to scale, rotate or move the object

@@ -4,9 +4,9 @@ With a foundation of being able to design a level with tiles, you also need to c
 
 ## Adding Game Object to Level
 
-Most objects in Gravity Flip follow the same process when being added to a level:
+Most objects in Gravity Flip follow these steps when being added to a level:
 
-1. In the FileSystem, locate the object's **`.tscn`** file
+1. In the FileSystem, locate the object's **`.tscn`** file inside the **`scenes`** folder
 2. Drag the file into your scene. Its collision area should appear in blue
 3. Position and orient the object using the **Transform** dropdown in the Details Panel
 
@@ -28,7 +28,7 @@ Some objects have additional settings that you can modify through the Details Pa
 
 1. Find Gravity Change in the Details Panel and enter the direction you want gravity to change
 
-?> **Note:** Only four values are supported, and they must be written in all caps: **`RIGHT, UP, DOWN, LEFT`**
+> **Note:** Only four values are supported, and they must be written in all caps: **`RIGHT, UP, DOWN, LEFT`**
 
 **Teleporter**
 
@@ -38,4 +38,4 @@ Teleporters require two objects to function. One acts as the entrance, while the
 2. Select the first teleporter and locate **Landing Zone** in the Details Panel
 3. Assign the second teleporter as its landing zone by by dragging the teleporter node from the Scene Dock into the **Assign…** box or by clicking the box and selecting the node
 
-!> **Note:** The Landing Zone must reference another teleporter. Leaving it unassigned or assigning a different type of game object will cause the game to crash when a player enters the teleporter.
+> **Note:** The Landing Zone must reference another teleporter. Leaving it unassigned or assigning a different type of game object will cause the game to crash when a player enters the teleporter.

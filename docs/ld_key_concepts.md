@@ -4,7 +4,7 @@
 
 A node is a single unit of functionality that can be combined to create new game objects and scenes. You can think of nodes as templates of code that have pre-built functions for you to use and manipulate as needed.
 
-Within Gravity Flip, nodes are essential to every aspect of the game. As a level designer, you’ll be utilizing different nodes to help create levels. Most of the nodes you’ll be dealing with will be TileMapLayer, Node2D, and Camera2D. You’ll learn more how you’ll use these in the <a href="#/LD_task_docs">task documentation</a>.
+Within Gravity Flip, nodes are essential to every aspect of the game. As a level designer, you’ll be utilizing different nodes to help create levels. Most of the nodes you’ll be dealing with will be TileMapLayer, Node2D, and Camera2D. You’ll learn more how you’ll use these in the [task documentation](LD_task_docs.md).
 
 ## What is a Scene?
 
@@ -20,8 +20,10 @@ Within Gravity Flip, scripts are typically connected to each game mechanic. As a
 
 ## What is a Sprite?
 
-A sprite is a collection of images that when played sequentially display an animation. Sprites are utilized as a way to make your game look nice and give life to the interactions within.
+A sprite is an image that represents a game object or character.Sprites can be combined so that when played sequentially they display an animation. Sprites are utilized as a way to make your game look nice and give life to the interactions within.
 
 Within Gravity Flip, you won’t be dealing with many of the spritesheets besides those that are connected to a game object.
 
 ## What is a TileSet?
+
+A TileSet is a collection of tiles that can be used to create game levels. The tileset usually gets the tiles from tilesheet images, usually in a `png` format. The TileSet allows developers and designers to customize how players interact with the different tiles.

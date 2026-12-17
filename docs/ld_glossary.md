@@ -5,7 +5,7 @@
 **Ghost Collision:** A bug where players and objects collide with a surface that isn't there  
 **Inspector:** The panel for viewing and editing the selected node's settings  
 **Node:** A single unit of functionality. Scenes are made up of nodes  
-**Physics Layer:** The TileSet setting that gives tiles collision  
+**Physics Layer:** The TileSet setting that introduces collision physics to the tiles within a TileSet
 **Scene:** A collection of nodes saved as a **`.tscn`** file. Every level and game object is a scene  
 **Script:** A **`.gd`** file that adds different behaviors and functionality to objects and systems  
 **Scene Dock:** The panel listing every node in the current scene  

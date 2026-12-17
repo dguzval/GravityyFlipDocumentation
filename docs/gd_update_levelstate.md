@@ -6,7 +6,7 @@ This section will cover how to update the level state. We'll walk through creati
 
 ## Modifying the LevelState
 
-1. Open up the **`level_state.gd`** script
+1. Open the **`level_state.gd`** script
 2. Add this variable just below the `save_location` constant to always grab the player variable from a level
 
    ```gdscript
@@ -17,13 +17,13 @@ This section will cover how to update the level state. We'll walk through creati
 
    ```gdscript
    ####OTHERVARIABLES########
-   # THe different options that our gravity will be and the currentGravity
+   # The different options that our gravity will be and the currentGravity
    # which will default to pull players down
    enum GravityDirection {DOWN, LEFT, RIGHT, UP}
    var currentGravity = GravityDirection.DOWN
    ```
 
-4. Within the script copy and paste the function below:
+4. Within the script copy and paste the function at the end of the script:
 
    ```gdscript
    # Changes the direction gravity pulls in the game. It updates the world's
@@ -57,7 +57,7 @@ This section will cover how to update the level state. We'll walk through creati
            currentGravity = gravity_direction
    ```
 
-5. Add this line at the end of `reset_for_level` to make sure that it resets on level change
+5. Add this line at the end of **`reset_for_level`** to make sure that it resets on level change
 
    ```gdscript
    currentGravity = GravityDirection.DOWN
@@ -65,5 +65,5 @@ This section will cover how to update the level state. We'll walk through creati
 
 ## Updating Current Gravity Mechanics
 
-1. Open up the **`gravity_button.gd`** script and replace the code within it to rely on `change_gravity`
-2. Open up the **`teleporter.gd`** script and replace the code within it to rely on `change_gravity(...)`
+1. Open up the **`gravity_button.gd`** script and replace the code that changes gravity to rely on `change_gravity`
+2. Open up the **`teleporter.gd`** script and replace the code that changes gravity to rely on `change_gravity(...)`
